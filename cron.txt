@@ -1,0 +1,5 @@
+# Ежедневная резервная копия базы данных
+0 2 * * * /home/user/cms-backup/backup.sh
+
+# Полная копия сайта каждое воскресенье
+0 3 * * 0 /home/user/cms-backup/backup.sh
