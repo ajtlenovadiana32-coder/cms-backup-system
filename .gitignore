@@ -1,0 +1,13 @@
+# Резервные копии
+*.sql
+*.gz
+*.zip
+
+# Секретные данные
+.env
+passwords.txt
+config.php
+
+# Папки с копиями
+backups/
+cms-backups/
